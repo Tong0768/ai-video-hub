@@ -4,7 +4,7 @@
 
 ## 本地打开
 
-直接双击 `docs/index.html`，无需服务器。修改数据后，在项目目录运行 `python3 scripts/build.py`，再刷新网页。
+直接双击 `docs/index.html`，无需服务器。离线复制时请保留整个 `docs` 目录，包括配图。修改数据后，在项目目录运行 `python3 scripts/build.py`，再刷新网页。
 
 运行 `python3 -m unittest discover -s tests -v` 可离线检查数据、监测状态切换和网页构建。测试使用临时目录，不会覆盖正式监测记录。
 
@@ -26,6 +26,7 @@
 - `data/knowledge.json`：唯一正式知识数据源。包含模型、工具、赛道、方法、学习计划、日志与监测链接。
 - `data/monitor.json`：自动监测状态与变动历史，不是核实后的知识。
 - `src/template.html`：界面；一般更新不需要改它。
+- `docs/assets/tracks/`：赛道示意图，使用内置 imagegen 生成并压缩为 800 × 450 WebP。赛道的 `cover` 对应不带扩展名的文件名，`coverAlt` 描述画面。未设置 `cover` 时显示原文字卡片。
 - `scripts/build.py`：从数据生成可离线打开的 `docs/index.html`。
 - `scripts/check_sources.py`：检查来源页面的可见文本指纹。首次运行只建立基线，后续差异标记为待审核；不会自动改价格、排名、版本。网页布局、动态文本、访问限制可能产生误报或漏报。
 

@@ -17,6 +17,16 @@ class HubTests(unittest.TestCase):
     def test_project_data(self):
         build.validate(self.data, json.loads((build.root / 'data/monitor.json').read_text()))
 
+    def test_track_covers(self):
+        for track in self.data['tracks']:
+            if 'cover' not in track:
+                continue
+            with self.subTest(track=track['name']):
+                self.assertRegex(track['cover'], r'^[a-z0-9-]+$')
+                self.assertTrue(track['coverAlt'].strip())
+                image = build.root / 'docs/assets/tracks' / (track['cover'] + '.webp')
+                self.assertEqual(image.read_bytes()[8:12], b'WEBP')
+
     def test_invalid_quote(self):
         model = dict(name='测试', price=1, currency='USD', status='已核价',
                      checked='2026-12-17', provider='测试', res='720p', source='https://example.org/')
