@@ -1,5 +1,48 @@
 {
-  "checked": null,
-  "sources": {},
+  "checked": "2026-12-17T05:35:31+00:00",
+  "sources": {
+    "runway-price": {
+      "hash": "eac626bccabb234eaa7b21cd9fb6862246cca679fde1afc067709df260afa8c0",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    },
+    "runway-models": {
+      "hash": "4bf3bfb19f7a772c721affff16b0348df3b1b4240283b8903c6b17c3edafbfaf",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    },
+    "aliyun-price": {
+      "hash": "00363857570d104d1dd47089e0ae3dd9c7e3bc9bc01ba33de6e17566998559d1",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    },
+    "wan-spec": {
+      "hash": "8c4c8fc9f62f2f2f5f0e6cfcba9a41aeff83edc7412dd24847918f1cc3ae58c5",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    },
+    "remotion": {
+      "hash": "6ce28a12f2d76dc8d4e8e37746bd750cb41a93027eeea221625564ecfeada9ff",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    },
+    "comfy": {
+      "hash": "cc5cc36af461637cab3e3bdb580972f418b85102232bd1c72c5d3012cb168599",
+      "status": "baseline",
+      "pending": false,
+      "error": null,
+      "checked": "2026-12-17T05:35:31+00:00"
+    }
+  },
   "events": []
 }
