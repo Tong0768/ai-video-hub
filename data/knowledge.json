@@ -974,9 +974,10 @@
       "url": "https://github.com/Comfy-Org/ComfyUI"
     },
     {
-      "id": "ark-models",
-      "name": "火山方舟模型列表",
-      "url": "https://docs.volcengine.com/docs/ark/model-list"
+      "id": "qwen-image",
+      "name": "通义千问 Qwen-Image 开源项目",
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "monitorUrl": "https://raw.githubusercontent.com/QwenLM/Qwen-Image/main/README.md"
     },
     {
       "id": "seedance",
@@ -1108,7 +1109,7 @@
     {
       "date": "2026-12-17",
       "title": "扩展官方来源监测",
-      "detail": "监测范围从 6 个来源扩至 30 个，新增模型文档、API 价目、会员方案、开源项目和制作案例。网页变化经人工核实后再更新知识库。"
+      "detail": "日检从 6 个来源扩至 30 个，新增模型文档、API 价目、会员方案、开源项目和制作案例。Qwen-Image 纳入日检，火山方舟模型列表改为每周核查。网页变化经人工核实后再更新知识库。"
     },
     {
       "date": "2026-12-17",
