@@ -41,9 +41,13 @@ def validate(data, monitor):
     for week in data['learning']:
         require(isinstance(week['tasks'], list), f"{week['title']} 任务应为数组")
     ids = set()
+    urls = set()
     for source in data['sources']:
         key = source['id']
         require(key and key not in ids and https_url(source['url']), f'监测来源无效或重复：{key}')
+        url = source.get('monitorUrl', source['url'])
+        require(https_url(url) and url not in urls, f'监测地址无效或重复：{key}')
+        urls.add(url)
         ids.add(key)
 
 

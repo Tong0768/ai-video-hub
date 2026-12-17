@@ -1,3 +1,4 @@
+import gzip
 import io
 import json
 import tempfile
@@ -44,13 +45,69 @@ class HubTests(unittest.TestCase):
         self.data['sources'] = [source, source]
         with self.assertRaises(ValueError):
             build.validate(self.data, self.monitor)
+        self.data['sources'] = [source, dict(source, id='other', url='https://example.org/page',
+                                             monitorUrl=source['url'])]
+        with self.assertRaises(ValueError):
+            build.validate(self.data, self.monitor)
+        self.data['sources'][1]['monitorUrl'] = 'http://example.org/'
+        with self.assertRaises(ValueError):
+            build.validate(self.data, self.monitor)
 
     def test_fingerprint(self):
         text = '公开内容 ' * 100
         self.assertEqual(check_sources.fingerprint(text),
-                         check_sources.fingerprint(f'<p>{text}</p><script>1</script><style>2</style>'))
+                         check_sources.fingerprint(f'<p>{text}</p><script>1</script><style>2</style><template>3</template>'))
         with self.assertRaises(ValueError):
             check_sources.fingerprint('内容过短')
+        with self.assertRaises(ValueError):
+            check_sources.fingerprint('404错误页 ' + text)
+
+    def test_monitor_url_and_gzip(self):
+        src = {'url': 'https://example.org/', 'monitorUrl': 'https://example.org/doc.md'}
+        text = '模型文档 ' * 100
+        for body in (gzip.compress(text.encode()), b'not gzip'):
+            response = io.BytesIO(body)
+            response.headers = {'Content-Encoding': 'gzip'}
+            with patch('urllib.request.urlopen', return_value=response) as request:
+                _, result, error = check_sources.fetch(src)
+                self.assertEqual(request.call_args.args[0].full_url, src['monitorUrl'])
+            if body == b'not gzip':
+                self.assertIsNone(result)
+                self.assertTrue(error)
+            else:
+                self.assertIsNone(error)
+                self.assertEqual(result, check_sources.fingerprint(text))
+
+    def test_review_only_current_version(self):
+        src = {'id': 'video', 'name': '视频'}
+        self.data['sources'] = [src]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(check_sources, 'ROOT', Path(tmp)):
+            folder = Path(tmp) / 'data'
+            folder.mkdir()
+            (folder / 'knowledge.json').write_text(json.dumps(self.data))
+            state = folder / 'monitor.json'
+            self.monitor['sources']['video'] = {'hash': 'v2', 'pending': True, 'status': 'error'}
+            self.monitor['events'] = [{'id': 'video'}, {'id': 'other'}]
+            state.write_text(json.dumps(self.monitor))
+            with self.assertRaises(ValueError):
+                check_sources.mark_reviewed('video', 'v2')
+            with patch.object(check_sources, 'fetch', return_value=(src, 'v2', None)):
+                check_sources.main()
+            before = state.read_bytes()
+            with self.assertRaises(ValueError):
+                check_sources.mark_reviewed('video', 'v1')
+            self.assertEqual(state.read_bytes(), before)
+            check_sources.mark_reviewed('video', 'v2')
+            reviewed = json.loads(state.read_text())
+            self.assertFalse(reviewed['sources']['video']['pending'])
+            self.assertIn('reviewed', reviewed['events'][0])
+            self.assertNotIn('reviewed', reviewed['events'][1])
+            with patch.object(check_sources, 'fetch', return_value=(src, 'v3', None)):
+                check_sources.main()
+            changed = json.loads(state.read_text())
+            self.assertTrue(changed['sources']['video']['pending'])
+            self.assertNotIn('reviewed', changed['events'][0])
+            self.assertIn('reviewed', changed['events'][1])
 
     def test_monitor_and_build(self):
         src = {'id': 'test', 'name': '测试</script>', 'url': 'https://example.org/'}

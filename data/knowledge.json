@@ -972,9 +972,144 @@
       "id": "comfy",
       "name": "ComfyUI GitHub",
       "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "ark-models",
+      "name": "火山方舟模型列表",
+      "url": "https://docs.volcengine.com/docs/ark/model-list"
+    },
+    {
+      "id": "seedance",
+      "name": "字节 Seedance 2.0 介绍",
+      "url": "https://seed.bytedance.com/zh/seedance2_0"
+    },
+    {
+      "id": "minimax-video",
+      "name": "MiniMax 视频生成指南",
+      "url": "https://platform.minimax.io/docs/guides/video-generation",
+      "monitorUrl": "https://platform.minimax.io/docs/guides/video-generation.md"
+    },
+    {
+      "id": "minimax-price",
+      "name": "MiniMax 国际站 API 价目",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "monitorUrl": "https://platform.minimax.io/docs/pricing/overview.md"
+    },
+    {
+      "id": "vidu",
+      "name": "Vidu 视频模型与示例",
+      "url": "https://www.vidu.com/"
+    },
+    {
+      "id": "pixverse",
+      "name": "PixVerse 开发文档",
+      "url": "https://docs.platform.pixverse.ai/"
+    },
+    {
+      "id": "liveportrait",
+      "name": "可灵团队 LivePortrait 项目",
+      "url": "https://github.com/KlingAIResearch/LivePortrait",
+      "monitorUrl": "https://raw.githubusercontent.com/KlingAIResearch/LivePortrait/main/readme.md"
+    },
+    {
+      "id": "wan-open",
+      "name": "万相 Wan2.2 开源项目",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "monitorUrl": "https://raw.githubusercontent.com/Wan-Video/Wan2.2/main/README.md"
+    },
+    {
+      "id": "hunyuan",
+      "name": "腾讯混元 HunyuanVideo 1.5",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+      "monitorUrl": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanVideo-1.5/main/README.md"
+    },
+    {
+      "id": "cosyvoice",
+      "name": "阿里 CosyVoice 语音合成",
+      "url": "https://github.com/QwenAudio/CosyVoice",
+      "monitorUrl": "https://raw.githubusercontent.com/QwenAudio/CosyVoice/main/README.md"
+    },
+    {
+      "id": "ltx",
+      "name": "Lightricks LTX-2 开源项目",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "monitorUrl": "https://raw.githubusercontent.com/Lightricks/LTX-2/main/README.md"
+    },
+    {
+      "id": "veo-price",
+      "name": "Google Cloud 模型价目（含 Veo）",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+    },
+    {
+      "id": "veo",
+      "name": "Google DeepMind Veo 展示",
+      "url": "https://deepmind.google/models/veo/"
+    },
+    {
+      "id": "runway-log",
+      "name": "Runway Dev 更新日志",
+      "url": "https://docs.dev.runwayml.com/changelog/"
+    },
+    {
+      "id": "openai-image",
+      "name": "OpenAI 图像生成指南",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation/"
+    },
+    {
+      "id": "bfl",
+      "name": "Black Forest Labs API 价目",
+      "url": "https://docs.bfl.ai/quick_start/pricing",
+      "monitorUrl": "https://docs.bfl.ai/quick_start/pricing.md"
+    },
+    {
+      "id": "pika",
+      "name": "Pika 会员方案与积分",
+      "url": "https://pika.art/pricing"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen 数字人 API 更新",
+      "url": "https://developers.heygen.com/docs/changelog",
+      "monitorUrl": "https://developers.heygen.com/docs/changelog.md"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs 语音与音效更新",
+      "url": "https://elevenlabs.io/docs/changelog"
+    },
+    {
+      "id": "comfy-log",
+      "name": "ComfyUI 节点与版本更新",
+      "url": "https://docs.comfy.org/changelog",
+      "monitorUrl": "https://docs.comfy.org/changelog.md"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg 发行与技术动态",
+      "url": "https://ffmpeg.org/"
+    },
+    {
+      "id": "blender",
+      "name": "Blender 版本说明",
+      "url": "https://developer.blender.org/docs/release_notes/"
+    },
+    {
+      "id": "remotion-blog",
+      "name": "Remotion 开发博客",
+      "url": "https://www.remotion.dev/blog/"
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield 创作教程与案例",
+      "url": "https://higgsfield.ai/blog"
     }
   ],
   "logs": [
+    {
+      "date": "2026-12-17",
+      "title": "扩展官方来源监测",
+      "detail": "监测范围从 6 个来源扩至 30 个，新增模型文档、API 价目、会员方案、开源项目和制作案例。网页变化经人工核实后再更新知识库。"
+    },
     {
       "date": "2026-12-17",
       "title": "创作赛道配图",
