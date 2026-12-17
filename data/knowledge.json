@@ -1,0 +1,1003 @@
+{
+  "updated": "2026-12-17",
+  "models": [
+    {
+      "name": "Seedance 2.5",
+      "company": "字节跳动",
+      "kind": "视频",
+      "scene": "多模态参考 / 短剧 / 广告",
+      "res": "720p",
+      "price": 0.3,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Seedance 2.5 Flash",
+      "company": "字节跳动",
+      "kind": "视频",
+      "scene": "漫剧 / 快速试错",
+      "res": "720p",
+      "price": 0.2,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Seedance 2.0 Mini",
+      "company": "字节跳动",
+      "kind": "视频",
+      "scene": "低成本试错",
+      "res": "480p",
+      "price": 0.07,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Kling 4.0",
+      "company": "快手",
+      "kind": "视频",
+      "scene": "人物动作 / 广告 / 真人短剧",
+      "res": "720p",
+      "price": 0.157,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Kling 4.0 Flash",
+      "company": "快手",
+      "kind": "视频",
+      "scene": "快速试错",
+      "res": "未注明",
+      "price": 0.094,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Kling 4.5 Preview",
+      "company": "快手",
+      "kind": "视频",
+      "scene": "预览版测试",
+      "res": "480p",
+      "price": 0.066,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Gemini Omni 1.2 Flash",
+      "company": "Google",
+      "kind": "视频",
+      "scene": "音画 / 通用镜头",
+      "res": "720p",
+      "price": 0.07,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Wan 3.0",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "参考视频 / 图生视频",
+      "res": "720p",
+      "price": 0.1,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Wan 3.0 Prime",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "快速推理",
+      "res": "720p",
+      "price": 0.14,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "HappyWan",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "多模态参考",
+      "res": "720p",
+      "price": 0.1,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "MiniMax H3 Max",
+      "company": "MiniMax",
+      "kind": "视频",
+      "scene": "人物故事",
+      "res": "768p",
+      "price": 0.08,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Hailuo 3 Lite",
+      "company": "MiniMax",
+      "kind": "视频",
+      "scene": "低成本素材",
+      "res": "768p",
+      "price": 0.04,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Hailuo 3 Highspeed",
+      "company": "MiniMax",
+      "kind": "视频",
+      "scene": "快速素材",
+      "res": "768p",
+      "price": 0.06,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Gen-4.5",
+      "company": "Runway",
+      "kind": "视频",
+      "scene": "影视 / 广告",
+      "res": "未注明",
+      "price": 0.12,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Aleph 2.0",
+      "company": "Runway",
+      "kind": "视频",
+      "scene": "视频编辑",
+      "res": "任意",
+      "price": 0.28,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Veo 3.1",
+      "company": "Google",
+      "kind": "视频",
+      "scene": "有声电影镜头",
+      "res": "有声档",
+      "price": 0.4,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Veo 3.1 Fast",
+      "company": "Google",
+      "kind": "视频",
+      "scene": "有声快速镜头",
+      "res": "有声档",
+      "price": 0.15,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "PixVerse V7",
+      "company": "PixVerse",
+      "kind": "视频",
+      "scene": "创意特效",
+      "res": "720p",
+      "price": 0.071,
+      "currency": "USD",
+      "provider": "Runway Dev",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "2026-12-17",
+      "note": "仅输出价，输入、参考素材与最低计费另查。",
+      "status": "已核价"
+    },
+    {
+      "name": "Wan 3.0 国内",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "参考视频 / 图生视频",
+      "res": "480p",
+      "price": 0.3,
+      "currency": "CNY",
+      "provider": "阿里云百炼",
+      "source": "https://docs.bailian.console.aliyun.com/zh/model-studio/wan3-0-video",
+      "checked": "2026-12-17",
+      "note": "输入与输出视频均可能按秒计费。",
+      "status": "已核价"
+    },
+    {
+      "name": "Wan 3.0 国内",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "参考视频 / 图生视频",
+      "res": "720p",
+      "price": 0.6,
+      "currency": "CNY",
+      "provider": "阿里云百炼",
+      "source": "https://docs.bailian.console.aliyun.com/zh/model-studio/wan3-0-video",
+      "checked": "2026-12-17",
+      "note": "输入与输出视频均可能按秒计费。",
+      "status": "已核价"
+    },
+    {
+      "name": "Wan 3.0 国内",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "参考视频 / 图生视频",
+      "res": "1080p",
+      "price": 1.2,
+      "currency": "CNY",
+      "provider": "阿里云百炼",
+      "source": "https://docs.bailian.console.aliyun.com/zh/model-studio/wan3-0-video",
+      "checked": "2026-12-17",
+      "note": "输入与输出视频均可能按秒计费。",
+      "status": "已核价"
+    },
+    {
+      "name": "GPT Image 2.6",
+      "company": "OpenAI",
+      "kind": "图片",
+      "scene": "参考图 / 分镜",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Nano Banana",
+      "company": "Google",
+      "kind": "图片",
+      "scene": "多图参考 / 角色",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Seedream",
+      "company": "字节跳动",
+      "kind": "图片",
+      "scene": "漫剧 / 场景",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://dev.runway.com/pricing",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "FLUX",
+      "company": "Black Forest Labs",
+      "kind": "图片",
+      "scene": "资产 / 风格",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://bfl.ai/",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Wan 2.2",
+      "company": "阿里",
+      "kind": "视频",
+      "scene": "开放权重工作流",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://github.com/Wan-Video/Wan2.2",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "LTX",
+      "company": "Lightricks",
+      "kind": "视频",
+      "scene": "本地与节点工作流",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://github.com/Lightricks/LTX-Video",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "CosyVoice",
+      "company": "阿里",
+      "kind": "音频",
+      "scene": "中文配音",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://github.com/FunAudioLLM/CosyVoice",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Whisper",
+      "company": "OpenAI",
+      "kind": "音频",
+      "scene": "字幕识别",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://github.com/openai/whisper",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "GPT-6.2",
+      "company": "OpenAI",
+      "kind": "文本",
+      "scene": "研究 / 剧本 / 分镜",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://chatgpt.com/",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Claude",
+      "company": "Anthropic",
+      "kind": "文本",
+      "scene": "编剧 / 审稿",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://claude.ai/",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    },
+    {
+      "name": "Gemini",
+      "company": "Google",
+      "kind": "文本",
+      "scene": "研究 / 分镜",
+      "res": "—",
+      "price": null,
+      "currency": "USD",
+      "provider": "各官方渠道",
+      "source": "https://gemini.google.com/",
+      "checked": "",
+      "note": "本条仅为研究候选，具体版本、能力与费用需核实。",
+      "status": "待补充"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "AI 真人短剧",
+      "desc": "都市、古装、悬疑、玄幻；角色与对白一致性。",
+      "level": "高",
+      "low": 100,
+      "high": 600,
+      "stack": "ChatGPT → Nano Banana / Seedream → Seedance / Kling → 剪映",
+      "steps": [
+        "分集剧本与人物资产",
+        "逐镜分镜和参考图",
+        "参考生成，检查表演与连续性",
+        "配音、字幕、剪辑"
+      ],
+      "biz": "分账、版权、定制"
+    },
+    {
+      "name": "AI 漫剧",
+      "desc": "静态漫画、动态漫、2D / 3D 动画漫剧。",
+      "level": "中高",
+      "low": 10,
+      "high": 250,
+      "stack": "ChatGPT → Seedream → Wan / Seedance Flash → MiniMax Audio",
+      "steps": [
+        "角色与画风设定",
+        "漫画分镜",
+        "局部运动与重点镜头",
+        "配音合成"
+      ],
+      "biz": "IP、分账"
+    },
+    {
+      "name": "AI 动画故事",
+      "desc": "儿童故事、寓言、动物、原创角色。",
+      "level": "中高",
+      "low": 20,
+      "high": 200,
+      "stack": "ChatGPT → GPT Image → Kling / Wan → 剪映",
+      "steps": [
+        "故事结构",
+        "角色设定图",
+        "图生视频与动作控制",
+        "音效与合成"
+      ],
+      "biz": "原创 IP、授权"
+    },
+    {
+      "name": "知识科普",
+      "desc": "历史、农业、茶叶、科学、财经；先核查事实。",
+      "level": "中",
+      "low": 3,
+      "high": 50,
+      "stack": "ChatGPT → GPT Image → Remotion / Manim → Wan",
+      "steps": [
+        "查证选题",
+        "旁白与知识结构",
+        "信息图、实拍与少量生成镜头",
+        "字幕与事实复核"
+      ],
+      "biz": "获客、广告"
+    },
+    {
+      "name": "教育课程",
+      "desc": "语言、软件、数学、职业技能。",
+      "level": "低",
+      "low": 1,
+      "high": 25,
+      "stack": "ChatGPT → Remotion / Manim → TTS",
+      "steps": [
+        "明确学习目标",
+        "例题、讲义和口播",
+        "代码动画或录屏",
+        "审核与字幕"
+      ],
+      "biz": "课程、订阅"
+    },
+    {
+      "name": "数字人口播",
+      "desc": "新闻解说、企业讲解、多语言营销。",
+      "level": "低",
+      "low": 3,
+      "high": 30,
+      "stack": "ChatGPT → MiniMax Audio / ElevenLabs → HeyGen",
+      "steps": [
+        "审核脚本",
+        "授权音色与头像",
+        "口型驱动",
+        "字幕与校验"
+      ],
+      "biz": "企业服务、营销"
+    },
+    {
+      "name": "电商与品牌广告",
+      "desc": "商品展示、商家宣传；包装与文字必须准确。",
+      "level": "中",
+      "low": 40,
+      "high": 400,
+      "stack": "实拍商品 → GPT Image → Kling / Seedance → 剪映",
+      "steps": [
+        "保留真实商品图",
+        "卖点与分镜",
+        "生成场景和运动",
+        "品牌、文案与商标审核"
+      ],
+      "biz": "商家接单"
+    },
+    {
+      "name": "创意流量视频",
+      "desc": "解压、反差、萌宠、视觉特效。",
+      "level": "低中",
+      "low": 10,
+      "high": 100,
+      "stack": "ChatGPT → Hailuo / PixVerse / Seedance Flash",
+      "steps": [
+        "合法参考热点",
+        "小样试错",
+        "制作开头与节奏",
+        "发布并复盘"
+      ],
+      "biz": "流量收益"
+    },
+    {
+      "name": "影视短片 / MV",
+      "desc": "科幻、艺术短片、音乐影像。",
+      "level": "高",
+      "low": 200,
+      "high": 1000,
+      "stack": "ChatGPT → Seedream → Seedance / Gen-4.5 → DaVinci",
+      "steps": [
+        "美术设定",
+        "分镜与镜头规划",
+        "高质量动态生成",
+        "调色与授权音乐"
+      ],
+      "biz": "商业定制"
+    },
+    {
+      "name": "纪录片 / 场景复原",
+      "desc": "历史、地方文化、非遗；区分真实与生成画面。",
+      "level": "高",
+      "low": 20,
+      "high": 200,
+      "stack": "资料 / 实拍 → GPT Image → Wan / Kling → 剪映",
+      "steps": [
+        "文献、实地素材",
+        "复原图与标注",
+        "动态镜头",
+        "事实核查和后期"
+      ],
+      "biz": "文旅、商业推广"
+    }
+  ],
+  "tools": [
+    {
+      "name": "ChatGPT",
+      "category": "编剧研究",
+      "model": "GPT",
+      "url": "https://chatgpt.com/",
+      "desc": "研究、编剧、图片"
+    },
+    {
+      "name": "Claude",
+      "category": "编剧研究",
+      "model": "Claude",
+      "url": "https://claude.ai/",
+      "desc": "长文、剧本"
+    },
+    {
+      "name": "Gemini",
+      "category": "编剧研究",
+      "model": "Gemini",
+      "url": "https://gemini.google.com/",
+      "desc": "多模态研究"
+    },
+    {
+      "name": "DeepSeek",
+      "category": "编剧研究",
+      "model": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "desc": "中文文案"
+    },
+    {
+      "name": "即梦",
+      "category": "图片视频",
+      "model": "Seedream / Seedance",
+      "url": "https://jimeng.jianying.com/",
+      "desc": "中文创作"
+    },
+    {
+      "name": "可灵",
+      "category": "图片视频",
+      "model": "Kling",
+      "url": "https://klingai.com/",
+      "desc": "动作与视频"
+    },
+    {
+      "name": "海螺",
+      "category": "图片视频",
+      "model": "Hailuo",
+      "url": "https://hailuoai.video/",
+      "desc": "人物和故事"
+    },
+    {
+      "name": "阿里云百炼",
+      "category": "图片视频",
+      "model": "Wan",
+      "url": "https://www.aliyun.com/product/bailian",
+      "desc": "国内 API"
+    },
+    {
+      "name": "Runway",
+      "category": "图片视频",
+      "model": "Gen / Aleph / 第三方",
+      "url": "https://runwayml.com/",
+      "desc": "生成与编辑"
+    },
+    {
+      "name": "Google Flow",
+      "category": "图片视频",
+      "model": "Veo 等",
+      "url": "https://labs.google/fx/tools/flow",
+      "desc": "影视制作"
+    },
+    {
+      "name": "Midjourney",
+      "category": "图片视频",
+      "model": "Midjourney",
+      "url": "https://www.midjourney.com/",
+      "desc": "艺术美术"
+    },
+    {
+      "name": "Recraft",
+      "category": "图片视频",
+      "model": "Recraft",
+      "url": "https://www.recraft.ai/",
+      "desc": "矢量插画"
+    },
+    {
+      "name": "PixVerse",
+      "category": "图片视频",
+      "model": "PixVerse",
+      "url": "https://pixverse.ai/",
+      "desc": "创意特效"
+    },
+    {
+      "name": "ElevenLabs",
+      "category": "声音",
+      "model": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "desc": "多语言配音"
+    },
+    {
+      "name": "MiniMax Audio",
+      "category": "声音",
+      "model": "MiniMax Speech",
+      "url": "https://www.minimax.io/",
+      "desc": "中文配音"
+    },
+    {
+      "name": "CosyVoice",
+      "category": "声音",
+      "model": "CosyVoice",
+      "url": "https://github.com/FunAudioLLM/CosyVoice",
+      "desc": "开源语音"
+    },
+    {
+      "name": "Fish Audio",
+      "category": "声音",
+      "model": "Fish Speech",
+      "url": "https://fish.audio/",
+      "desc": "语音合成"
+    },
+    {
+      "name": "Suno",
+      "category": "声音",
+      "model": "Suno",
+      "url": "https://suno.com/",
+      "desc": "音乐，需核对授权"
+    },
+    {
+      "name": "Udio",
+      "category": "声音",
+      "model": "Udio",
+      "url": "https://www.udio.com/",
+      "desc": "音乐，需核对授权"
+    },
+    {
+      "name": "HeyGen",
+      "category": "数字人",
+      "model": "Avatar 系列",
+      "url": "https://www.heygen.com/",
+      "desc": "数字人、口型"
+    },
+    {
+      "name": "Synthesia",
+      "category": "数字人",
+      "model": "数字人模型",
+      "url": "https://www.synthesia.io/",
+      "desc": "企业教育视频"
+    },
+    {
+      "name": "LivePortrait",
+      "category": "数字人",
+      "model": "LivePortrait",
+      "url": "https://github.com/KwaiVGI/LivePortrait",
+      "desc": "肖像驱动"
+    },
+    {
+      "name": "剪映",
+      "category": "后期",
+      "model": "剪辑工具",
+      "url": "https://www.jianying.com/",
+      "desc": "字幕、剪辑"
+    },
+    {
+      "name": "DaVinci Resolve",
+      "category": "后期",
+      "model": "剪辑工具",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "desc": "调色、剪辑"
+    },
+    {
+      "name": "Topaz Video",
+      "category": "后期",
+      "model": "增强模型",
+      "url": "https://www.topazlabs.com/",
+      "desc": "画质增强"
+    },
+    {
+      "name": "Whisper",
+      "category": "后期",
+      "model": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "desc": "语音识别"
+    },
+    {
+      "name": "FFmpeg",
+      "category": "自动化",
+      "model": "非生成模型",
+      "url": "https://ffmpeg.org/",
+      "desc": "音视频处理"
+    },
+    {
+      "name": "Remotion",
+      "category": "自动化",
+      "model": "React / 代码",
+      "url": "https://www.remotion.dev/",
+      "desc": "代码驱动视频"
+    },
+    {
+      "name": "Manim",
+      "category": "自动化",
+      "model": "Python / 代码",
+      "url": "https://www.manim.community/",
+      "desc": "数学动画"
+    },
+    {
+      "name": "Blender",
+      "category": "自动化",
+      "model": "3D 引擎",
+      "url": "https://www.blender.org/",
+      "desc": "3D动画"
+    },
+    {
+      "name": "ComfyUI",
+      "category": "自动化",
+      "model": "节点工作流",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "desc": "节点生成与批处理"
+    },
+    {
+      "name": "n8n",
+      "category": "自动化",
+      "model": "流程编排",
+      "url": "https://n8n.io/",
+      "desc": "自动化编排"
+    },
+    {
+      "name": "Codex",
+      "category": "自动化",
+      "model": "编码 Agent",
+      "url": "https://chatgpt.com/codex",
+      "desc": "开发生产流程"
+    },
+    {
+      "name": "Seko",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "https://seko.sensetime.com/",
+      "desc": "短剧漫剧候选"
+    },
+    {
+      "name": "小云雀",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    },
+    {
+      "name": "白日梦",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    },
+    {
+      "name": "巨日禄",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    },
+    {
+      "name": "万兴剧厂",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    },
+    {
+      "name": "LibTV",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    },
+    {
+      "name": "OiiOii",
+      "category": "一站式",
+      "model": "平台集成",
+      "url": "",
+      "desc": "上一轮研究候选；官网、开放地区与实际能力待核实。"
+    }
+  ],
+  "methods": [
+    {
+      "name": "文生视频 T2V",
+      "desc": "直接从提示词生成镜头；人物一致性弱时用参考图。",
+      "stack": "Seedance / Kling / Wan",
+      "scene": "空镜、创意"
+    },
+    {
+      "name": "图生视频 I2V",
+      "desc": "先固定图像资产再动态化。",
+      "stack": "GPT Image / Seedream → 视频模型",
+      "scene": "角色、商品"
+    },
+    {
+      "name": "首尾帧控制",
+      "desc": "指定开始与结束画面，中间由模型生成。",
+      "stack": "Wan / Kling",
+      "scene": "工艺、转场"
+    },
+    {
+      "name": "多模态参考 R2V",
+      "desc": "人物、场景、视频、音频组合参考；能力因版本不同。",
+      "stack": "Seedance / Wan",
+      "scene": "叙事、广告"
+    },
+    {
+      "name": "视频转视频 V2V",
+      "desc": "以原有镜头作为动作或构图参考，修改风格和场景。",
+      "stack": "Aleph / Wan",
+      "scene": "编辑、复用授权素材"
+    },
+    {
+      "name": "代码驱动视频",
+      "desc": "通过程序绘制图表、字幕和动画，按模板渲染。",
+      "stack": "Codex / Remotion / Manim / FFmpeg",
+      "scene": "科普、教育、财经"
+    }
+  ],
+  "sources": [
+    {
+      "id": "runway-price",
+      "name": "Runway Dev API 价目",
+      "url": "https://dev.runway.com/pricing"
+    },
+    {
+      "id": "runway-models",
+      "name": "Runway Dev 模型目录",
+      "url": "https://docs.dev.runwayml.com/guides/models/"
+    },
+    {
+      "id": "aliyun-price",
+      "name": "阿里云百炼价格",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing"
+    },
+    {
+      "id": "wan-spec",
+      "name": "Wan 3.0 模型文档",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/wan3-0-video"
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion 官方文档",
+      "url": "https://www.remotion.dev/"
+    },
+    {
+      "id": "comfy",
+      "name": "ComfyUI GitHub",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    }
+  ],
+  "logs": [
+    {
+      "date": "2026-12-17",
+      "title": "核对视频输出单价",
+      "detail": "按渠道与档位复核 Runway Dev 18 条和阿里云百炼北京地域 3 条视频输出单价，金额未变。百炼 Wan 3.0 的输入视频时长也计费，计算器仅估算输出部分。"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "建立初始知识库",
+      "detail": "复核 Runway Dev 与阿里云百炼部分视频 API 价格；工具与场景分类为研究索引，非实测排行。"
+    }
+  ],
+  "learning": [
+    {
+      "title": "第 1 周 · 基础模型",
+      "tasks": [
+        "同一镜头测试即梦、可灵、万相",
+        "完成三条小样",
+        "记录费用与废片率"
+      ]
+    },
+    {
+      "title": "第 2 周 · 完整作品",
+      "tasks": [
+        "制作一条科普",
+        "制作一条商品广告",
+        "制作一条 60 秒漫剧"
+      ]
+    },
+    {
+      "title": "第 3 周 · 工作流",
+      "tasks": [
+        "测试一站式平台",
+        "建立角色资产",
+        "比较成片质量与耗时"
+      ]
+    },
+    {
+      "title": "第 4 周 · 自动化",
+      "tasks": [
+        "构建 Remotion 模板",
+        "测试配音字幕合成",
+        "评估市场反馈"
+      ]
+    }
+  ]
+}
