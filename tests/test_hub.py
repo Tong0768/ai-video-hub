@@ -18,6 +18,25 @@ class HubTests(unittest.TestCase):
     def test_project_data(self):
         build.validate(self.data, json.loads((build.root / 'data/monitor.json').read_text()))
 
+    def test_tutorials(self):
+        for track in self.data['tracks']:
+            guide = track['tutorial']
+            self.assertEqual(len(guide['plans']), 4)
+            self.assertEqual(len({plan['prompt'] for plan in guide['plans'].values()}), 4)
+            self.assertGreaterEqual(len(guide['shots']), 3)
+        for method in self.data['methods']:
+            self.assertIn(method['ref'], self.data['tutorialRefs'])
+
+    def test_invalid_tutorial(self):
+        guide = self.data['tracks'][0]['tutorial']
+        for changes in [{'slug': 'tech'}, {'slug': self.data['tracks'][1]['tutorial']['slug']},
+                        {'refs': ['missing']}, {'plans': {}}, {'shots': []}]:
+            with self.subTest(changes=changes), patch.dict(guide, changes), self.assertRaises(ValueError):
+                build.validate_tutorials(self.data)
+        for changes in [{'clips': -1}, {'takes': True}, {'prompt': ''}, {'steps': []}]:
+            with self.subTest(changes=changes), patch.dict(guide['plans']['start'], changes), self.assertRaises(ValueError):
+                build.validate_tutorials(self.data)
+
     def test_track_covers(self):
         for track in self.data['tracks']:
             if 'cover' not in track:

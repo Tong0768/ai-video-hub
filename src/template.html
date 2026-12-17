@@ -1,16 +1,123 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Video Hub · AI 视频技术情报库</title>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <style>
-:root{color-scheme:dark;--bg:#0b111b;--panel:#121c2a;--line:#26364a;--text:#e8eef8;--muted:#a3b2c7;--accent:#76d8c9;--blue:#8ab5fb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;background:#172334;border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer}button:hover{border-color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}aside{position:sticky;top:0;height:100vh;background:#101824;border-right:1px solid var(--line);padding:28px 18px;overflow:auto}.brand{display:flex;align-items:center;gap:10px}.brand-title{font-size:23px;line-height:1.35;font-weight:750;letter-spacing:-.7px;color:var(--accent)}.sub{font-size:12px;color:var(--muted)}nav{display:grid;gap:6px;margin-top:30px}nav button{background:transparent;text-align:left;border-color:transparent;color:var(--muted)}nav button.active{background:#203345;color:var(--text);border-color:#325066}main{width:100%;max-width:1400px;padding:30px 36px 60px;margin:auto;align-self:start}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1.5px}.date{font-size:12px;color:var(--muted)}h1{font-size:32px;line-height:1.3;letter-spacing:-.8px;margin:0 0 12px}h2{font-size:21px;margin:28px 0 13px}h3{font-size:17px;margin:0 0 8px}p{margin:6px 0 12px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:linear-gradient(115deg,#152b3d,#172435 55%,#142a2c);border:1px solid #2d4757;border-radius:16px;padding:30px;margin-bottom:22px}.hero p{max-width:710px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.panel{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px;min-width:0}.track-cover{position:relative;margin:-18px -18px 14px;border-radius:11px 11px 0 0;overflow:hidden;background:var(--line)}.track-cover img{display:block;width:100%;height:auto}.track-cover figcaption{position:absolute;right:9px;bottom:8px;padding:2px 7px;border-radius:5px;background:rgba(10,17,27,.76);color:#fff;font-size:11px}.metric strong{font-size:30px;line-height:1.25;display:block;letter-spacing:-1px}.metric .muted{font-size:12px}.tag{display:inline-block;background:#203349;color:#c5d9f5;border-radius:5px;font-size:11px;padding:2px 7px;margin:0 5px 8px 0}.tag.green{color:var(--accent);background:#173831}.stack{padding:10px 12px;background:#0e1724;border-radius:7px;color:#b5d6fb;font-size:13px;overflow-wrap:anywhere}.range{font-size:19px;font-weight:650;color:var(--accent);margin-top:10px}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toolbar input{flex:1;min-width:180px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;background:var(--panel)}th,td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);white-space:nowrap;background:#172334}td:first-child{min-width:150px}td:nth-child(4){min-width:155px}tr:last-child td{border-bottom:0}.field{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:14px}.field label{font-size:13px;color:var(--muted)}.calcgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}.total{font-size:44px;font-weight:700;color:var(--accent);letter-spacing:-1px;overflow-wrap:anywhere}.itemline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.itemline:last-child{border-bottom:0}ol{padding-left:22px;margin:8px 0;color:var(--muted)}.notice{border-left:3px solid #617d9e;padding:9px 14px;color:var(--muted);font-size:13px;margin:14px 0;background:#142031}.empty{padding:24px;color:var(--muted)}.footer{margin-top:30px;font-size:12px;color:var(--muted)}.break{overflow-wrap:anywhere}.check{display:flex;align-items:flex-start;gap:8px;margin:9px 0}.check input{accent-color:var(--accent);margin-top:6px}.check:has(input:checked){color:var(--muted);text-decoration:line-through}@media(max-width:850px){.shell{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:16px}nav{display:flex;overflow:auto;margin-top:14px}nav button{white-space:nowrap}.brand-title{font-size:19px}main{padding:20px 16px 40px}.metrics{grid-template-columns:repeat(2,1fr)}.calcgrid{grid-template-columns:1fr}.hero{padding:20px}h1{font-size:26px}.top{align-items:flex-start}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s}}</style></head><body><div class="shell"><aside><div class="brand"><img src="assets/favicon.png" width="36" height="36" alt=""><div><div class="brand-title">AI Video Hub</div><div class="sub">个人 AI 视频技术情报库</div></div></div><nav id="nav" aria-label="网站导航"></nav><p class="sub" style="margin-top:28px">研究 · 制作 · 验证<br>V1.0 / 持续更新</p></aside><main><div class="top"><div class="eyebrow">RESEARCH / PRODUCTION</div><div id="updated" class="date"></div></div><div id="view"></div><div class="footer">所有赛道预算均为规划估算，模型选型为研究候选，不代表实测排行。商业使用前请核查授权、地区与平台要求。</div></main></div><script type="application/json" id="payload">__PAYLOAD__</script><script>
+:root{color-scheme:dark;--bg:#0b111b;--panel:#121c2a;--line:#26364a;--text:#e8eef8;--muted:#a3b2c7;--accent:#76d8c9;--blue:#8ab5fb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;background:#172334;border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer}button:hover{border-color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}aside{position:sticky;top:0;height:100vh;background:#101824;border-right:1px solid var(--line);padding:28px 18px;overflow:auto}.brand{display:flex;align-items:center;gap:10px}.brand-title{font-size:23px;line-height:1.35;font-weight:750;letter-spacing:-.7px;color:var(--accent)}.sub{font-size:12px;color:var(--muted)}nav{display:grid;gap:6px;margin-top:30px}nav button{background:transparent;text-align:left;border-color:transparent;color:var(--muted)}nav button.active{background:#203345;color:var(--text);border-color:#325066}main{width:100%;max-width:1400px;padding:30px 36px 60px;margin:auto;align-self:start}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1.5px}.date{font-size:12px;color:var(--muted)}h1{font-size:32px;line-height:1.3;letter-spacing:-.8px;margin:0 0 12px}h2{font-size:21px;margin:28px 0 13px}h3{font-size:17px;margin:0 0 8px}p{margin:6px 0 12px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:linear-gradient(115deg,#152b3d,#172435 55%,#142a2c);border:1px solid #2d4757;border-radius:16px;padding:30px;margin-bottom:22px}.hero p{max-width:710px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.panel{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px;min-width:0}.track-cover{position:relative;margin:-18px -18px 14px;border-radius:11px 11px 0 0;overflow:hidden;background:var(--line)}.track-cover img{display:block;width:100%;height:auto}.track-cover figcaption{position:absolute;right:9px;bottom:8px;padding:2px 7px;border-radius:5px;background:rgba(10,17,27,.76);color:#fff;font-size:11px}.metric strong{font-size:30px;line-height:1.25;display:block;letter-spacing:-1px}.metric .muted{font-size:12px}.tag{display:inline-block;background:#203349;color:#c5d9f5;border-radius:5px;font-size:11px;padding:2px 7px;margin:0 5px 8px 0}.tag.green{color:var(--accent);background:#173831}.stack{padding:10px 12px;background:#0e1724;border-radius:7px;color:#b5d6fb;font-size:13px;overflow-wrap:anywhere}.range{font-size:19px;font-weight:650;color:var(--accent);margin-top:10px}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.toolbar input{flex:1;min-width:180px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;background:var(--panel)}th,td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);white-space:nowrap;background:#172334}td:first-child{min-width:150px}td:nth-child(4){min-width:155px}tr:last-child td{border-bottom:0}.field{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:14px}.field label{font-size:13px;color:var(--muted)}.calcgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}.total{font-size:44px;font-weight:700;color:var(--accent);letter-spacing:-1px;overflow-wrap:anywhere}.itemline{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.itemline:last-child{border-bottom:0}ol{padding-left:22px;margin:8px 0;color:var(--muted)}.notice{border-left:3px solid #617d9e;padding:9px 14px;color:var(--muted);font-size:13px;margin:14px 0;background:#142031}.empty{padding:24px;color:var(--muted)}.footer{margin-top:30px;font-size:12px;color:var(--muted)}.break{overflow-wrap:anywhere}.check{display:flex;align-items:flex-start;gap:8px;margin:9px 0}.check input{accent-color:var(--accent);margin-top:6px}.check:has(input:checked){color:var(--muted);text-decoration:line-through}@media(max-width:850px){.shell{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:16px}nav{display:flex;overflow:auto;margin-top:14px}nav button{white-space:nowrap}.brand-title{font-size:19px}main{padding:20px 16px 40px}.metrics{grid-template-columns:repeat(2,1fr)}.calcgrid{grid-template-columns:1fr}.hero{padding:20px}h1{font-size:26px}.top{align-items:flex-start}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s}}
+.lesson-link{display:inline-block;margin-top:12px;font-weight:600;font-size:14px}
+.lesson-heading,.prompt-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.lesson-heading{margin:24px 0 14px;font-size:14px}
+.lesson-heading h2{margin:0}
+.lesson{max-width:940px;margin:0 auto;overflow-wrap:anywhere}
+.lesson-intro{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:24px;margin:24px 0}
+.lesson-intro .track-cover{margin:0;border-radius:12px}
+.lesson h2{font-size:19px}
+.shot{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:12px 0}
+.shot:first-child{padding-top:0}.shot:last-child{padding-bottom:0}
+.shot+.shot{border-top:1px solid var(--line)}
+.shot strong,.lesson-price strong,.prompt-box [role=status]{color:var(--accent)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}
+.plans [aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#173831}
+.lesson ol{color:inherit;margin:16px 0}.lesson li{padding:4px 0}.lesson li::marker{color:var(--accent)}
+.prompt-box{background:var(--bg);padding:14px;border-radius:9px;margin:14px 0 20px}
+.prompt-box p{margin:8px 0 0;user-select:text;white-space:pre-wrap}
+.prompt-box button{font-size:13px;padding:6px 10px}
+.references{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:14px}
+summary{cursor:pointer;color:var(--blue);padding:6px 0}
+@media(max-width:720px){
+  .lesson-intro{grid-template-columns:1fr;gap:14px}
+  .plans{grid-template-columns:repeat(2,1fr)}
+  .shot{grid-template-columns:1fr;gap:4px}
+  .lesson-heading{font-size:13px}
+}
+
+</style></head><body><div class="shell"><aside><div class="brand"><img src="assets/favicon.png" width="36" height="36" alt=""><div><div class="brand-title">AI Video Hub</div><div class="sub">个人 AI 视频技术情报库</div></div></div><nav id="nav" aria-label="网站导航"></nav><p class="sub" style="margin-top:28px">研究 · 制作 · 验证<br>V1.0 / 持续更新</p></aside><main><div class="top"><div class="eyebrow">RESEARCH / PRODUCTION</div><div id="updated" class="date"></div></div><div id="view"></div><div class="footer">所有赛道预算均为规划估算，模型选型为研究候选，不代表实测排行。商业使用前请核查授权、地区与平台要求。</div></main></div><script type="application/json" id="payload">__PAYLOAD__</script><script>
 'use strict';const {data:D,monitor:S}=JSON.parse(document.getElementById('payload').textContent);const $=id=>document.getElementById(id);const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const link=(url,label='官网 ↗')=>/^https:\/\//.test(url||'')?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'<span class="muted">待核实</span>';const tags=x=>`<span class="tag">${esc(x)}</span>`;const heading=(title,desc)=>`<h1>${esc(title)}</h1><p class="muted">${esc(desc)}</p>`;const grid=x=>`<div class="grid">${x.join('')}</div>`;const panel=x=>`<article class="panel">${x}</article>`;const navs=[['home','行业总览'],['tracks','创作赛道'],['models','模型数据库'],['tools','工具导航'],['methods','制作方法'],['cost','成本计算器'],['learn','学习与实践'],['updates','动态更新']];const money=n=>Number(n).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});let page='home';const matched=(obj,q)=>Object.values(obj).some(v=>v!=null&&String(v).toLowerCase().includes(q.trim().toLowerCase()));const price=m=>m.price===null?'待核实':`${m.currency==='USD'?'$':'¥'}${m.price}/秒`;const trackCover=t=>t.cover?`<figure class="track-cover"><img src="assets/tracks/${esc(t.cover)}.webp" width="800" height="450" loading="lazy" decoding="async" alt="${esc(t.coverAlt)}"><figcaption>AI 示意图</figcaption></figure>`:'';
-const trackCard=t=>panel(`${trackCover(t)}${tags('难度 '+t.level)}<h3>${esc(t.name)}</h3><p class="muted">${esc(t.desc)}</p><div class="stack">${esc(t.stack)}</div><ol>${t.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="range">¥${esc(t.low)}–${esc(t.high)}<span class="small muted"> / 成片分钟</span></div><div class="small muted">变现：${esc(t.biz)}</div>`);
+const trackCard=t=>panel(`${trackCover(t)}${tags('难度 '+t.level)}<h3>${esc(t.name)}</h3><p class="muted">${esc(t.desc)}</p><div class="stack">${esc(t.stack)}</div><ol>${t.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="range">¥${esc(t.low)}–${esc(t.high)}<span class="small muted"> / 成片分钟</span></div><div class="small muted">变现：${esc(t.biz)}</div>${t.tutorial?`<a class="lesson-link" id="track-${esc(t.tutorial.slug)}" href="#methods/${esc(t.tutorial.slug)}">查看详细教程 →</a>`:''}`);
 function home(){return `<div class="hero"><div class="eyebrow">AI VIDEO INTELLIGENCE</div><h1>AI 视频技术情报库</h1><p class="muted">从内容赛道到模型选型、制作流程与成本分析。持续跟踪官方信息，用实际作品验证技术路线。</p><button data-go="models">查看模型数据库 →</button> <button data-go="cost">估算制作成本 →</button></div><div class="metrics">${[[D.tracks.length,'创作赛道'],[D.models.length,'模型 / 报价条目'],[D.tools.length,'工具索引'],[D.sources.length,'监测来源']].map(([n,l])=>panel(`<div class="metric"><strong>${n}</strong><span class="muted">${l}</span></div>`)).join('')}</div><h2>优先探索</h2>${grid([D.tracks[3],D.tracks[6],D.tracks[1]].filter(Boolean).map(trackCard))}<h2>最新知识更新</h2>${D.logs.slice(0,3).map(l=>panel(`<div class="small muted">${esc(l.date)}</div><h3>${esc(l.title)}</h3><p>${esc(l.detail)}</p>`)).join('')}<div class="notice">自动监测状态：${S.checked?esc(S.checked):'尚未执行首次线上检查'}。监测与知识核验是两个独立环节。</div>`}
 function tracks(){return heading('创作赛道',`${D.tracks.length} 类内容方向；成本为不含人工、投流和授权的规划估算。`)+grid(D.tracks.map(trackCard))}
 function models(){return heading('模型数据库','可搜索模型、厂商、场景和报价渠道。保留分辨率、价格来源和核价日期，不混用会员价格。')+`<div class="toolbar"><input id="mq" placeholder="搜索模型、厂商、场景…" aria-label="搜索模型"><select id="mk" aria-label="模型类别"><option value="">全部类别</option>${[...new Set(D.models.map(m=>m.kind))].map(x=>`<option>${esc(x)}</option>`).join('')}</select><select id="ms" aria-label="核价状态"><option value="">全部状态</option><option>已核价</option><option>待补充</option></select></div><p class="small muted" id="mcount"></p><div class="tablewrap"><table><thead><tr><th>模型 / 厂商</th><th>类别</th><th>输出价</th><th>场景</th><th>渠道 / 档位</th><th>来源 / 日期</th></tr></thead><tbody id="mrows"></tbody></table></div><p class="notice">价格仅用于预算参考。输入视频、最低计费、地区、音频与税费可能另计。预览版不能视作稳定商用版本。</p>`}
 function modelRows(){let q=$('mq').value,k=$('mk').value,s=$('ms').value;let ms=D.models.filter(m=>matched(m,q)&&(!k||m.kind===k)&&(!s||m.status===s));$('mcount').textContent=`显示 ${ms.length} / ${D.models.length} 条`; $('mrows').innerHTML=ms.length?ms.map(m=>`<tr><td><strong>${esc(m.name)}</strong><br><span class="muted">${esc(m.company)}</span></td><td>${tags(m.kind)}</td><td><strong>${esc(price(m))}</strong></td><td>${esc(m.scene)}</td><td>${esc(m.provider)}<br>${esc(m.res)}</td><td>${link(m.source,'来源 ↗')}<br><span class="small muted">${esc(m.checked||m.status)}</span><br><span class="small muted">${esc(m.note)}</span></td></tr>`).join(''):'<tr><td colspan="6" class="empty">未找到匹配模型。</td></tr>'}
 function tools(){return heading('工具导航','按生产环节查找平台。工具链接与实际地区开放情况仍需使用前核实。')+`<div class="toolbar"><input id="tq" aria-label="搜索工具" placeholder="搜索工具或模型…"><select id="tc" aria-label="工具分类"><option value="">全部分类</option>${[...new Set(D.tools.map(t=>t.category))].map(c=>`<option>${esc(c)}</option>`).join('')}</select></div><div id="toolrows"></div>`}
 function toolRows(){let q=$('tq').value,c=$('tc').value;let list=D.tools.filter(t=>matched(t,q)&&(!c||t.category===c));$('toolrows').innerHTML=list.length?grid(list.map(t=>panel(`${tags(t.category)}<h3>${esc(t.name)}</h3><p>${esc(t.desc)}</p><div class="small muted">${esc(t.model)}</div><p>${link(t.url)}</p>`))):'<div class="empty">没有匹配工具。</div>'}
-function methods(){return heading('制作方法','根据镜头需求选择生成方式，而不是全片统一使用一个模型。')+grid(D.methods.map((m,i)=>panel(`${tags('0'+(i+1))}<h3>${esc(m.name)}</h3><p>${esc(m.desc)}</p><div class="stack">${esc(m.stack)}</div><p class="small muted">适合：${esc(m.scene)}</p>`)))+`<h2>自动化层级</h2>${grid([['L1 手工','ChatGPT + 即梦 + 剪映'],['L2 一站式','Seko 等创作平台'],['L3 节点工作流','ComfyUI + API + n8n'],['L4 自定义生产','Codex + Remotion + FFmpeg']].map(([n,s])=>panel(`<h3>${n}</h3><div class="stack">${s}</div>`)))}`}
+const modes={start:'入门',save:'低成本',quality:'高质量',auto:'自动化'};
+const reference=id=>{
+  const r=D.tutorialRefs?.[id];
+  return r?link(r.url,r.name+' ↗'):'';
+};
+function promptBox(title,text,hint=''){
+  return `<div class="prompt-box"><div class="prompt-head"><strong>${esc(title)}</strong>
+    <button type="button" data-copy>复制提示词</button></div>
+    ${hint?`<div class="small muted">${esc(hint)}</div>`:''}<p>${esc(text)}</p>
+    <span role="status" class="small"></span></div>`;
+}
+async function copyPrompt(button){
+  const box=button.closest('.prompt-box'), prompt=box.querySelector('p'), status=box.querySelector('[role=status]');
+  try{
+    await navigator.clipboard.writeText(prompt.textContent);
+    status.textContent='已复制';
+  }catch{
+    const range=document.createRange();
+    range.selectNodeContents(prompt);
+    const selection=window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent='浏览器限制了自动复制，请长按或手动复制选中文字。';
+  }
+}
+function methods(){
+  const lessons=D.tracks.filter(t=>t.tutorial);
+  const catalog=lessons.map(t=>{
+    const g=t.tutorial;
+    return panel(`${trackCover(t)}${tags(t.name)}${tags(g.aspect)}<h3>${esc(g.title)}</h3>
+      <p class="muted">${esc(g.goal)}</p><a class="lesson-link" href="#methods/${esc(g.slug)}" aria-label="查看详细教程 · ${esc(t.name)}">查看详细教程 →</a>`);
+  });
+  const common=D.methods.map((m,i)=>panel(`${tags(String(i+1).padStart(2,'0'))}
+    <h3>${esc(m.name)}</h3><p>${esc(m.desc)}</p><div class="stack">${esc(m.stack)}</div>
+    <p class="small muted">适合：${esc(m.scene)}</p>
+    ${m.how?`<details><summary>操作与示例</summary><p>${esc(m.how)}</p>${promptBox('练习提示词',m.example)}${reference(m.ref)}</details>`:''}`));
+  return heading('制作方法','先选想做的视频，再按时间和预算挑选方案。每篇都有分镜、操作步骤和可复制的提示词。')+
+    `<div class="lesson-heading"><h2>实战制作教程</h2><a href="#methods/tech">通用制作技术 ↓</a></div>
+    ${catalog.length?grid(catalog):'<p class="muted">暂无赛道教程，可先查看下方通用技术。</p>'}
+    <h2 id="tech">通用制作技术</h2>${grid(common)}
+    <h2>自动化层级</h2>${grid([['L1 手工','ChatGPT + 即梦 + 剪映'],['L2 一站式','Seko 等创作平台'],['L3 节点工作流','ComfyUI + API + n8n'],['L4 自定义生产','Codex + Remotion + FFmpeg']].map(([n,s])=>panel(`<h3>${n}</h3><div class="stack">${s}</div>`)))}`;
+}
+function planCost(plan){
+  if(!plan.clips)return '<strong>按秒生成镜头 ¥0.00</strong><p class="small muted">本方案未安排万相视频生成。数字人服务、配音、软件、素材和人工仍需按实际用量另计。</p>';
+  const m=D.models.find(m=>m.name==='Wan 3.0 国内'&&m.provider==='阿里云百炼'&&m.res==='720p'&&m.currency==='CNY'&&m.status==='已核价'&&Number.isFinite(m.price));
+  if(!m)return '万相 720p 单价待核实，暂停估算。';
+  const seconds=plan.clips*5*plan.takes;
+  return `<strong>预计 ¥${money(seconds*m.price)}</strong> · ${plan.clips} 镜 × 5 秒 × 每镜 ${plan.takes} 次 × ¥${esc(m.price)}/秒
+    <p class="small muted">按${link(m.source,'阿里云百炼 · 万相 3.0 北京 720p')} 的输出价估算，核价于 ${esc(m.checked)}。次数含首次，按完整生成时长计费，剪短也算。若上传视频，输入秒数另计。未含图片、配音、授权及人工。</p>`;
+}
+function planBody(g,mode){
+  const p=g.plans[mode];
+  const video=p.clips>0&&mode!=='auto';
+  const hint=video?'粘贴到视频生成工具。按上方步骤准备参考图，先试 5 秒，画幅选 '+g.aspect+'。':
+    mode==='auto'?'交给编程助手，附上分镜表和本地素材文件名，先检查方案。':'交给文字助手，按自己的素材修改，核对输出后再拍摄或剪辑。';
+  return `<div class="stack">${esc(p.tools)}</div><ol>${p.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+    ${mode==='auto'?'<p class="small muted">先用一组素材手动验证。未确认预算前只做本地预览，密钥不得写进提示词或公开文件。</p>':''}
+    ${promptBox(p.promptTitle,p.prompt,hint)}
+    <h3>生成费用估算</h3><div class="lesson-price">${planCost(p)}</div>
+    <a class="small" href="#cost">打开成本计算器自行调整 →</a>`;
+}
+function tutorial(track){
+  const g=track.tutorial;
+  return `<div class="lesson">
+    <div class="lesson-heading"><a href="#methods">← 全部教程</a><a href="#tracks/${esc(g.slug)}">查看对应赛道 →</a></div>
+    <div class="lesson-intro"><div>${tags(track.name)}${tags(g.aspect)}${tags(g.shots.length+' 镜')}
+      <h1>${esc(g.title)}</h1><p>${esc(g.goal)}</p>
+      <div class="small muted">示例练习 · ${esc(g.checked)} 核对参考资料 · 未实测成片</div></div>${trackCover(track)}</div>
+    <h2>开拍前准备</h2><p>${esc(g.assets)}</p>
+    <h2>分镜时间表</h2>
+    <div class="panel">${g.shots.map(s=>`<div class="shot"><strong>${esc(s.time)}</strong><span>${esc(s.action)}</span></div>`).join('')}</div>
+    <h2>选择制作方案</h2><div class="plans" role="group" aria-label="制作方案">
+      ${Object.entries(modes).map(([key,label])=>`<button type="button" data-mode="${key}" aria-pressed="${key==='start'}">${label}</button>`).join('')}</div>
+    <article class="panel" id="plan-body">${planBody(g,'start')}</article>
+    <h2>出片检查</h2><p><strong>常见问题　</strong>${esc(g.fix)}</p><p><strong>进阶练习　</strong>${esc(g.tip)}</p>
+    <p class="muted">建议按 ${esc(g.aspect)} 建立时间线，先用 720p、25 帧/秒检查节奏和字幕。保留素材原比例，导出后用手机完整看一次。使用前核对肖像、声音、音乐和平台授权。</p>
+    <h2>官方参考</h2><div class="references">${g.refs.map(reference).join('')}</div>
+    <div class="notice">分镜和提示词为本站练习示例。平台的模型版本、地区限制和价格请按实际使用渠道核对。</div>
+    <a href="#methods/tech">查看通用制作技术 →</a></div>`;
+}
 const priced=D.models.filter(m=>m.price!==null&&m.kind==='视频');function cost(){return heading('成本计算器','用动态镜头占比和重试次数估算实际需要生成的素材。')+`<div class="calcgrid"><div class="panel"><div class="field"><label for="dur">成片时长（秒）</label><input id="dur" type="number" step="any" min="0" max="86400" value="60"></div><div class="field"><label for="ratio">AI 动态镜头占比（%）</label><input id="ratio" type="number" step="any" min="0" max="100" value="60"></div><div class="field"><label for="retry">平均生成次数（含第一次）</label><input id="retry" type="number" min="1" max="100" step="0.1" value="3"></div><div class="field"><label for="sel">视频模型 / 计费渠道</label><select id="sel">${priced.map((m,i)=>`<option value="${i}" ${m.name==='Wan 3.0 国内'&&m.res==='720p'?'selected':''}>${esc(m.name)} · ${esc(m.res)} · ${esc(price(m))}</option>`).join('')}</select><span id="quote" class="small muted break"></span></div><div class="field"><label for="rate">美元换算人民币（手动预算汇率）</label><input id="rate" type="number" min="0.01" max="100" step="0.01" value="7"></div><div class="field"><label for="extra">图片、配音等其他费用（元）</label><input id="extra" type="number" min="0" step="0.01" value="10"></div><div class="field"><label for="qty">每月制作数量（条）</label><input id="qty" type="number" min="0" max="10000" value="30"></div></div><div class="panel"><div class="muted">单条视频预计成本</div><div class="total" id="total">—</div><div id="details"></div><div class="notice">公式：成片时长 × 动态画面占比 × 平均生成次数 × 输出单价 + 其他费用。未包含最低计费、输入素材计费、人工及推广。</div></div></div>`}
 function calc(){
   const m=priced[$('sel').value];
@@ -39,5 +146,25 @@ function updates(){
   const priority=s=>statusOf(s).pending?0:statusOf(s).status==='error'?1:2;
   const sources=[...D.sources].sort((a,b)=>priority(a)-priority(b));
   return heading('动态更新','自动监测官方页面变化，人工核实后才更新模型数据库。')+`<div class="notice">知识库版本：${esc(D.updated)}；最后自动检查：${esc(S.checked||'未运行')}。第一次检查只建立基线，变化不等于新模型；页面抓取失败不会覆盖原有数据。</div><h2>官方来源监测</h2><p class="muted" id="source-summary">共 ${sources.length} 个来源 · 待核实 ${pending} 个 · 检查失败 ${failed} 个</p>${grid(sources.map(s=>{let v=statusOf(s);let status=v.pending?(v.status==='error'?'检查失败 · 待核实变化':'待核实变化'):({baseline:'已建立基线',unchanged:'无变化',changed:'有变化',reviewed:'已审核',error:'检查失败'}[v.status]||'待首次检查');return panel(`${tags(status)}<h3>${esc(s.name)}</h3><p>${link(s.url,'查看来源 ↗')}</p><div class="small muted break">${esc(v.checked||'尚未执行')}${v.error?' · '+esc(v.error):''}</div>`) }))}<h2>已核实更新日志</h2>${D.logs.map(l=>panel(`<span class="small muted">${esc(l.date)}</span><h3>${esc(l.title)}</h3><p>${esc(l.detail)}</p>`)).join('')}<h2>监测变动历史</h2>${S.events.length?S.events.map(e=>panel(`<div class="small muted">${esc(e.date)}${e.reviewed?' · 审核完成于 '+esc(e.reviewed):''}</div><h3>${esc(e.title)}</h3><p>${esc(e.detail)}</p>`)).join(''):'<p class="muted">暂无监测事件。</p>'}`}
-const views={home,tracks,models,tools,methods,cost,learn,updates};function show(p){page=Object.prototype.hasOwnProperty.call(views,p)?p:'home';$('nav').innerHTML=navs.map(([id,n])=>`<button data-go="${id}" class="${id===page?'active':''}" ${id===page?'aria-current="page"':''}>${n}</button>`).join('');$('view').innerHTML=views[page]();if(page==='models'){['mq','mk','ms'].forEach(id=>$(id).addEventListener('input',modelRows));modelRows()}if(page==='tools'){['tq','tc'].forEach(id=>$(id).addEventListener('input',toolRows));toolRows()}if(page==='cost'){['dur','ratio','retry','sel','rate','extra','qty'].forEach(id=>$(id).addEventListener('input',calc));calc()}if(page==='learn')document.querySelectorAll('[data-task]').forEach(el=>el.addEventListener('change',()=>{let p=getProgress();p[el.dataset.task]=el.checked;try{localStorage.setItem('avh-progress',JSON.stringify(p));$('saveError').textContent=''}catch{$('saveError').textContent='浏览器存储不可用，本次勾选未保存。'}}));window.scrollTo(0,0)}document.addEventListener('click',e=>{let a=e.target.closest('[data-go]');if(a){location.hash=a.dataset.go;show(a.dataset.go)}});window.addEventListener('hashchange',()=>{if(location.hash.slice(1)!==page)show(location.hash.slice(1))});$('updated').textContent='知识更新 '+D.updated;show(location.hash.slice(1));
+const views={home,tracks,models,tools,methods,cost,learn,updates};let currentRoute='';
+function show(route){
+  currentRoute=route;
+  const [p,slug]=route.split('/');
+  const track=slug&&D.tracks.find(t=>t.tutorial?.slug===slug);
+  page=Object.prototype.hasOwnProperty.call(views,p)?p:'home';$('nav').innerHTML=navs.map(([id,n])=>`<button data-go="${id}" class="${id===page?'active':''}" ${id===page?'aria-current="page"':''}>${n}</button>`).join('');$('view').innerHTML=page==='methods'&&track?tutorial(track):views[page]();
+  if(page==='methods'&&track){
+    const buttons=document.querySelectorAll('[data-mode]');
+    buttons.forEach(btn=>btn.addEventListener('click',()=>{
+      buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===btn)));
+      $('plan-body').innerHTML=planBody(track.tutorial,btn.dataset.mode);
+    }));
+  }
+  if(page==='models'){['mq','mk','ms'].forEach(id=>$(id).addEventListener('input',modelRows));modelRows()}if(page==='tools'){['tq','tc'].forEach(id=>$(id).addEventListener('input',toolRows));toolRows()}if(page==='cost'){['dur','ratio','retry','sel','rate','extra','qty'].forEach(id=>$(id).addEventListener('input',calc));calc()}if(page==='learn')document.querySelectorAll('[data-task]').forEach(el=>el.addEventListener('change',()=>{let p=getProgress();p[el.dataset.task]=el.checked;try{localStorage.setItem('avh-progress',JSON.stringify(p));$('saveError').textContent=''}catch{$('saveError').textContent='浏览器存储不可用，本次勾选未保存。'}}));const target=page==='tracks'&&track?$('track-'+slug)?.closest('article'):page==='methods'&&slug==='tech'?$('tech'):null;
+  if(target)target.scrollIntoView({block:'start'});
+  else window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const copy=e.target.closest('[data-copy]');
+  if(copy){copyPrompt(copy);return}
+  let a=e.target.closest('[data-go]');if(a){location.hash=a.dataset.go;show(a.dataset.go)}});window.addEventListener('hashchange',()=>{if(location.hash.slice(1)!==currentRoute)show(location.hash.slice(1))});$('updated').textContent='知识更新 '+D.updated;show(location.hash.slice(1));
 </script></body></html>

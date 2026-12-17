@@ -18,6 +18,36 @@ def https_url(url):
     return parsed.scheme == 'https' and parsed.hostname and parsed.username is None
 
 
+def validate_tutorials(data):
+    refs = data.get('tutorialRefs', {})
+    for key, ref in refs.items():
+        require(ref['name'] and https_url(ref['url']), f'教程参考资料无效：{key}')
+    for method in data['methods']:
+        if 'how' in method:
+            require(method['how'] and method['example'] and method['ref'] in refs,
+                    f"{method['name']} 技术示例或引用无效")
+    slugs = {'tech'}
+    for track in data['tracks']:
+        if 'tutorial' not in track:
+            continue
+        guide = track['tutorial']
+        slug = guide['slug']
+        require(slug.isascii() and slug.isalnum() and slug not in slugs, f'教程链接无效或重复：{slug}')
+        slugs.add(slug)
+        date.fromisoformat(guide['checked'])
+        require(all(guide[k].strip() for k in ('title', 'aspect', 'goal', 'assets', 'fix', 'tip')),
+                f'{slug} 缺少教程内容')
+        require(guide['refs'] and all(key in refs for key in guide['refs']), f'{slug} 缺少官方参考')
+        require(guide['shots'] and all(s['time'] and s['action'] for s in guide['shots']), f'{slug} 缺少分镜')
+        require(set(guide['plans']) == {'start', 'save', 'quality', 'auto'}, f'{slug} 制作方案不完整')
+        for mode, plan in guide['plans'].items():
+            require(plan['tools'] and plan['promptTitle'] and plan['prompt'].strip()
+                    and len(plan['steps']) >= 3 and all(plan['steps']), f'{slug}/{mode} 操作步骤或提示词缺失')
+            clips, takes = plan['clips'], plan['takes']
+            require(type(clips) is int and type(takes) is int and
+                    ((clips == takes == 0) or (clips > 0 and takes > 0)), f'{slug}/{mode} 预算参数无效')
+
+
 def validate(data, monitor):
     date.fromisoformat(data['updated'])
     for key in ('models', 'tracks', 'tools', 'methods', 'sources', 'logs', 'learning'):
@@ -38,6 +68,7 @@ def validate(data, monitor):
     for track in data['tracks']:
         require(isinstance(track['steps'], list) and 0 <= track['low'] <= track['high'],
                 f"{track['name']} 步骤或预算范围不正确")
+    validate_tutorials(data)
     for week in data['learning']:
         require(isinstance(week['tasks'], list), f"{week['title']} 任务应为数组")
     ids = set()
