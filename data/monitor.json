@@ -1,47 +1,47 @@
 {
-  "checked": "2026-12-20T06:36:04+00:00",
+  "checked": "2026-12-21T07:22:53+00:00",
   "sources": {
     "runway-price": {
       "hash": "90e6321de68bed19472bb1e1210e61a50d9d82989d4e75106c7cddc0c89c2d4c",
-      "status": "changed",
+      "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "runway-models": {
       "hash": "5bbd3da4aa40f1bbdad078c2cd170f028ef3575e49556718a8c0a9875af2fc26",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "aliyun-price": {
       "hash": "041a05b2ddfed88b4c86acb47391b04712c4214e5c4e76c5611bb9d7b4c9a1bc",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "wan-spec": {
       "hash": "8c4c8fc9f62f2f2f5f0e6cfcba9a41aeff83edc7412dd24847918f1cc3ae58c5",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "remotion": {
       "hash": "de917304d4ee71adbfa67bcb410eb43a98372c7137dbc4d47b39be367f85e9a1",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "comfy": {
-      "hash": "f52fcb54d9b9b43010db7add7f38cbbdb3003f904bd291adc2152df1f34c27db",
+      "hash": "ebc394ded9f47775bd955ba6b45f7adcbfff82bb33ed1c2961146e78e8d9371f",
       "status": "changed",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "ark-models": {
       "hash": null,
@@ -55,171 +55,195 @@
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "minimax-video": {
       "hash": "5c4d6f99798163fea5b84b9e342f3c4a6339e105fa0b962d8eec99f46944f59c",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "minimax-price": {
       "hash": "428bded8c4a5e466ee499dd9d077ef5ee1f669db6a3e8fa26be63cab0afe4ae2",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "vidu": {
       "hash": "0a55d889fb409ac2f650d7058bb65a009f4209134d9742aa3a9540b629a2429f",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "pixverse": {
-      "hash": "8e81021d672e175852f94cf5bfd1d012aac0690549d6904094e30594484750e6",
-      "status": "unchanged",
+      "hash": "8c5234f76f0d6d03e9188814f8b1c9e9662ef83966b8b1cdf8eff9e6da481c90",
+      "status": "changed",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "liveportrait": {
       "hash": "aec911a779f7b296287905cbc6120e1714b275e76922f60131f5606753cd566b",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "wan-open": {
       "hash": "6efbb0ab02bcdc9c3ff1fc9d76dfae816091cfb460a313e83dadaa45f0df95f7",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "hunyuan": {
       "hash": "32d43150708ddadc491f55704080909ea958d5ec7a739968a5f2245694ecba31",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "cosyvoice": {
       "hash": "5a23d5e020ee6689339b8b00978acc4e049861218e0a2350630a5ffef54332f3",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "ltx": {
       "hash": "823d9b91dac037161a6bb59f3b1d2011deb1a121b0d21de8ccf7e891c0f9dfa1",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "veo-price": {
       "hash": "dab98a18ad38418072966d36b0592b4b29d93c38a27ac92201455245812a9d5e",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "veo": {
       "hash": "68860de7f40cb11bc5f864b7c91ea330361469077a5e6261345b0a40b53eeb8b",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "runway-log": {
       "hash": "f3cf70b839c64cac9501ef28b81099fe8ad9c5f8e04df687e86e5c2dc81af4b0",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "openai-image": {
       "hash": "08927d32008b8e5aec4fe04d1d431733453b401ebe561bf965c1d21d1dfd7459",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "bfl": {
       "hash": "639f659a71deee428d215584643c7aa563d4d198d4c09fde283188d0a998f3d1",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "pika": {
-      "hash": "b3081ea93f0e267f4361bc90a64013574a149bd2b35d5d2f9845b9a4084b1fd0",
-      "status": "unchanged",
+      "hash": "0b305d2b71e664045883db8d073bfa01b3410ade97a861d9e1312c00a1ab024a",
+      "status": "changed",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "heygen": {
       "hash": "d31ba326039441d3e665e0222991b0ef8dd5f9fff57735cf5a71a43db8dbc411",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "elevenlabs": {
       "hash": "f34a49265f252b779c29a624af1e3ffe5a254e1f3e5ea72d70b444c1cf53a95a",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "comfy-log": {
       "hash": "93f7ed23eb956108d498b831767fdc24f290e43c4976db03ece0c8f55cfcac22",
       "status": "unchanged",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "ffmpeg": {
       "hash": "adad3b60dbfa82d77513b4e5caf862ab122ba4c0ce34232c91cc24748cf239fb",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "blender": {
       "hash": "ee4d4b935da92e1a3d100b77bf445ce1494cf3b54bd01e74fc50bce5f3d63bf8",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "remotion-blog": {
       "hash": "513325bf1789e6885740e6f91ca3063b640ce68198ad37c25fae55ed96f77a69",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "higgsfield": {
-      "hash": "0c5e003dbfaa659391103749d313993dbb7dcf7081cc3df230f10fe91e798a0f",
+      "hash": "f9bcdf4d14cb046ff5bf87195a98628cdb11557c517cd0406c64925542745fc9",
       "status": "changed",
       "pending": true,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     },
     "qwen-image": {
       "hash": "28abf2b07228cdc79af5e6e7eb38cfacdeb7d49ef94fc24a79b155c6a055d66a",
       "status": "unchanged",
       "pending": false,
       "error": null,
-      "checked": "2026-12-20T06:36:04+00:00"
+      "checked": "2026-12-21T07:22:53+00:00"
     }
   },
   "events": [
+    {
+      "date": "2026-12-21T07:22:53+00:00",
+      "id": "higgsfield",
+      "title": "Higgsfield 创作教程与案例",
+      "detail": "网页可见文本变化，需人工核实是否为模型、价格或能力变化。"
+    },
+    {
+      "date": "2026-12-21T07:22:53+00:00",
+      "id": "pika",
+      "title": "Pika 会员方案与积分",
+      "detail": "网页可见文本变化，需人工核实是否为模型、价格或能力变化。"
+    },
+    {
+      "date": "2026-12-21T07:22:53+00:00",
+      "id": "pixverse",
+      "title": "PixVerse 开发文档",
+      "detail": "网页可见文本变化，需人工核实是否为模型、价格或能力变化。"
+    },
+    {
+      "date": "2026-12-21T07:22:53+00:00",
+      "id": "comfy",
+      "title": "ComfyUI GitHub",
+      "detail": "网页可见文本变化，需人工核实是否为模型、价格或能力变化。"
+    },
     {
       "date": "2026-12-20T06:36:04+00:00",
       "id": "higgsfield",
